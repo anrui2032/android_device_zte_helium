@@ -384,8 +384,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.radio@1.5.vendor \
     android.hardware.radio.config@1.2.vendor \
-    android.hardware.radio.deprecated@1.0.vendor \
-    libxml2
+    android.hardware.radio.deprecated@1.0.vendor
 
 # Seccomp
 PRODUCT_COPY_FILES += \

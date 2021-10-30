@@ -147,7 +147,7 @@ PRODUCT_PACKAGES += \
 
 # Fingerprint
 PRODUCT_PACKAGES += \
-    android.hardware.biometrics.fingerprint@2.1-service.helium
+    android.hardware.biometrics.fingerprint@2.3-service.helium
 
 # Fastbootd
 PRODUCT_PACKAGES += \

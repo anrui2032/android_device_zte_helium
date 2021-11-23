@@ -424,7 +424,7 @@ vendor/lib64/libwa_refocus.so
 vendor/lib64/libwa_rtdof.so
 vendor/lib64/libwa_widelens_undistort.so
 vendor/lib64/libzte_enhance.so
-vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
+vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|a32c1bf60af19f977a9743a326de16a340148869
 
 # Charger
 vendor/bin/hvdcp_opti

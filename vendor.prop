@@ -50,7 +50,7 @@ persist.vendor.qcom.bluetooth.soc=cherokee
 
 # Camera
 camera.disable_zsl_mode=true
-vendor.camera.aux.packagelist=org.lineageos.snap,org.codeaurora.snapcam
+vendor.camera.aux.packagelist=org.codeaurora.snapcam
 
 # CNE
 persist.vendor.cne.feature=1

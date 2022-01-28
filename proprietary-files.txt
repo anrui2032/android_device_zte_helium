@@ -744,7 +744,7 @@ vendor/lib64/libteec.so
 vendor/lib64/vendor.zte.fingerprint.ifaahidl@1.0.so
 
 # IMS
-system_ext/lib64/lib-imsvideocodec.so
+system_ext/lib64/lib-imsvideocodec.so|041df54f896402392b4ace293c5b8aa455a7075c
 system_ext/lib64/lib-imsvt.so
 system_ext/lib64/lib-imsvtextutils.so
 system_ext/lib64/lib-imsvtutils.so

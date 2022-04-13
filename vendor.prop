@@ -168,9 +168,6 @@ ro.nfc.port=I2C
 # Perf
 ro.vendor.extension_library=libqti-perfd-client.so
 
-# Qualcomm System Daemon
-persist.vendor.qcomsysd.enabled=1
-
 # RIL
 persist.radio.multisim.config=dsds
 persist.vendor.radio.add_power_save=1

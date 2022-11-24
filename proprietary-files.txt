@@ -532,7 +532,7 @@ vendor/etc/qdcm_calib_data_Visionox-RM692C9-1080-2460-6P9Inch-10bit.xml
 vendor/etc/qdcm_calib_data_Visionox-RM692C9-1080-2460-6P9Inch.xml
 
 # DPM
-framework/tcmclient.jar
+system/framework/tcmclient.jar
 system_ext/bin/dpmd
 system_ext/etc/dpm/dpm.conf
 system_ext/etc/init/dpmd.rc
@@ -737,7 +737,7 @@ vendor/firmware/a650_zap.elf
 vendor/firmware/a650_zap.mdt
 
 # IFAA
-priv-app/AlipayService/AlipayService.apk
+system/priv-app/AlipayService/AlipayService.apk
 vendor/bin/hw/vendor.zte.fingerprint.ifaahidl@1.0-service
 vendor/etc/init/vendor.zte.fingerprint.ifaahidl@1.0-service.rc
 vendor/lib64/libteec.so
@@ -1314,7 +1314,7 @@ vendor/lib64/libscveObjectTracker.so
 vendor/lib64/libscveObjectTracker_stub.so
 
 # Soter
-priv-app/SoterService/SoterService.apk
+system/priv-app/SoterService/SoterService.apk
 vendor/bin/hw/vendor.qti.hardware.soter@1.0-service
 vendor/etc/init/vendor.qti.hardware.soter@1.0-service.rc
 vendor/lib64/hw/vendor.qti.hardware.soter@1.0-impl.so
@@ -1364,7 +1364,7 @@ vendor/lib64/mediadrm/libwvdrmengine.so
 vendor/bin/cnss-daemon
 
 # WiFi Display
-framework/WfdCommon.jar
+system/framework/WfdCommon.jar
 system_ext/bin/wfdservice
 system_ext/etc/init/wfdservice.rc
 system_ext/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml

@@ -14,6 +14,16 @@ from extract_utils.main import (
     ExtractUtilsModule,
 )
 
+namespace_imports = [
+    'device/zte/helium',
+    'hardware/qcom-caf/sm8250',
+    'hardware/qcom-caf/wlan',
+    'vendor/qcom/opensource/commonsys/display',
+    'vendor/qcom/opensource/commonsys-intf/display',
+    'vendor/qcom/opensource/dataservices',
+    'vendor/qcom/opensource/display',
+]
+
 blob_fixups: blob_fixups_user_type = {
     'system_ext/lib64/lib-imsvideocodec.so': blob_fixup()
         .add_needed('lib-imsvtshim.so'),
@@ -27,6 +37,7 @@ blob_fixups: blob_fixups_user_type = {
 module = ExtractUtilsModule(
     'helium',
     'zte',
+    namespace_imports=namespace_imports,
     blob_fixups=blob_fixups,
 )
 

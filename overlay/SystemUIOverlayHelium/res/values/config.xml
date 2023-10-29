@@ -17,9 +17,6 @@
         <item>focus_mode_first_time_setup:custom(com.google.android.apps.wellbeing/.focusmode.quicksettings.FocusModeTileService)</item>
     </string-array>
 
-    <!-- The radius of the enrollment progress bar, in DP. -->
-    <integer name="config_udfpsEnrollProgressBar" translatable="false">99</integer>
-
     <!-- HBM type of UDFPS overlay.
             0 - GLOBAL HBM
             1 - LOCAL HBM

@@ -124,7 +124,6 @@ PRODUCT_PACKAGES += \
     gralloc.lito \
     libdisplayconfig.qti \
     libqdMetaData \
-    libvulkan \
     memtrack.lito \
     vendor.display.config@1.5 \
     vendor.display.config@1.11.vendor \

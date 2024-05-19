@@ -6,8 +6,3 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_helium.mk
-
-COMMON_LUNCH_CHOICES := \
-    lineage_helium-user \
-    lineage_helium-userdebug \
-    lineage_helium-eng

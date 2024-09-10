@@ -46,6 +46,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('lib-imsvtshim.so'),
     'vendor/lib64/libtsvideoprocess.so': blob_fixup()
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
+    ('vendor/lib64/mediadrm/libwvdrmengine.so', 'vendor/lib64/libwvhidl.so'): blob_fixup()
+        .add_needed('libcrypto_shim.so'),
     'vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so': blob_fixup()
         .sig_replace('21 00 80 52 13 0A 00 94', '21 00 80 52 1F 20 03 D5'),
     'vendor/lib64/hw/fingerprint.lito.so': blob_fixup()

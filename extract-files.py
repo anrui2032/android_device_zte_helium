@@ -53,6 +53,13 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/hw/fingerprint.lito.so': blob_fixup()
         .binary_regex_replace(b'libfingerprint.default.so\x00', b'fingerprint.lito.so\x00\x00\x00\x00\x00\x00\x00')
         .binary_regex_replace(b'fingerprint.gf95xx\x00', b'fingerprint\x00\x00\x00\x00\x00\x00\x00\x00'),
+    (
+        'vendor/lib64/libdpps.so',
+        'vendor/lib64/liblearningmodule.so',
+        'vendor/lib64/libpowercallback.so',
+        'vendor/lib64/libpowercore.so',
+    ): blob_fixup()
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

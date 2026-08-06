@@ -68,21 +68,15 @@ PRODUCT_PACKAGES += \
     audio.usb.default \
     libaacwrapper \
     libaudiopreprocessing \
-    libbatterylistener \
     libbundlewrapper \
-    libcomprcapture \
     libdownmix \
     libdynproc \
     libeffectproxy \
-    libhdmiedid \
-    libhfp \
     libldnhncr \
     libqcompostprocbundle \
     libqcomvisualizer \
     libqcomvoiceprocessing \
     libreverbwrapper \
-    libsndmonitor \
-    libtinycompress \
     libvisualizer \
     libvolumelistener
 

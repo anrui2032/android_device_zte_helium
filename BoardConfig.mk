@@ -55,8 +55,16 @@ TARGET_ENABLE_MEDIADRM_64 := true
 TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/config.fs
 
 # HIDL
-DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/manifest.xml
-DEVICE_MATRIX_FILE := $(DEVICE_PATH)/compatibility_matrix.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := \
+    $(DEVICE_PATH)/hidl/device_framework_matrix.xml \
+    $(DEVICE_PATH)/hidl/zte_framework_matrix.xml
+
+DEVICE_MANIFEST_FILE := \
+    $(DEVICE_PATH)/hidl/manifest.xml \
+    $(DEVICE_PATH)/hidl/zte_manifest.xml
+
+DEVICE_MATRIX_FILE := \
+    $(DEVICE_PATH)/hidl/compatibility_matrix.xml
 
 # Kernel
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true

@@ -1,0 +1,36 @@
+<compatibility-matrix version="2.0" type="framework">
+    <hal format="hidl" optional="true">
+        <name>vendor.goodix.hardware.biometrics.fingerprint</name>
+        <version>2.1</version>
+        <interface>
+            <name>IGoodixFingerprintDaemon</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.zte.fingerprint.ifaahidl</name>
+        <version>1.0</version>
+        <interface>
+            <name>IIfaaDaemon</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.zte.hardware.radio</name>
+        <version>1.0</version>
+        <interface>
+            <name>IVendorRadio</name>
+            <instance>slot1</instance>
+            <instance>slot2</instance>
+        </interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.zte.modem</name>
+        <version>1.0</version>
+        <interface>
+            <name>IModem</name>
+            <instance>instance0</instance>
+            <instance>instance1</instance>
+        </interface>
+    </hal>
+</compatibility-matrix>

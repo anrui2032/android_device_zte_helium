@@ -42,5 +42,5 @@ vendor.audio.feature.usb_offload.enable=true
 vendor.audio.feature.vbat.enable=true
 vendor.audio.feature.wsa.enable=false
 
-# ODM
+# QC Value Addons
 ro.vendor.qti.va_odm.support=1

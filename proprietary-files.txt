@@ -451,6 +451,11 @@ vendor/lib64/vendor.display.color@1.4.so
 vendor/lib64/vendor.display.color@1.5.so
 vendor/lib64/vendor.display.postproc@1.0.so
 
+# Display calibration
+vendor/etc/qdcm_calib_data_Visionox-RM692C9-1080-2460-6P9Inch-10bit-90hz.xml
+vendor/etc/qdcm_calib_data_Visionox-RM692C9-1080-2460-6P9Inch-10bit.xml
+vendor/etc/qdcm_calib_data_Visionox-RM692C9-1080-2460-6P9Inch.xml
+
 # DPM
 framework/tcmclient.jar
 system_ext/bin/dpmd

@@ -216,8 +216,12 @@ on post-fs-data
 
 # add i2c permissions
 on post-fs
-mkdir /persist/keybox 0755 root root
-mkdir /persist/omadm 0755 root root
+    mkdir /persist/keybox 0755 root root
+    mkdir /persist/omadm 0755 root root
+
+    # NFC
+    chmod 0660 /dev/pn553
+    chown nfc system /dev/pn553
 
 on mmi && property:ro.bootmode=ffbm-02
     chown system system /dev/i2c-8

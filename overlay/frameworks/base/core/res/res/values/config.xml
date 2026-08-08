@@ -41,19 +41,10 @@
          The user is forbidden from setting the brightness above this level. -->
     <integer name="config_screenBrightnessSettingMaximum">255</integer>
 
-    <!-- Screen brightness used to dim the screen when the user activity
-         timeout expires.  May be less than the minimum allowed brightness setting
-         that can be set by the user. -->
-    <integer name="config_screenBrightnessDim">13</integer>
-
     <!-- Screen brightness used to dim the screen while dozing in a very low power state.
          May be less than the minimum allowed brightness setting
          that can be set by the user. -->
     <integer name="config_screenBrightnessDoze">17</integer>
-
-    <!-- Default screen brightness setting.
-         Must be in the range specified by minimum and maximum. -->
-    <integer name="config_screenBrightnessSettingDefault">128</integer>
 
     <!-- Boolean indicating whether the HWC setColorTransform function can be performed efficiently
          in hardware. -->
@@ -261,25 +252,6 @@
          brightness changes occur in response to an observed change in light level that exceeds the
          hysteresis threshold. -->
     <integer name="config_autoBrightnessBrighteningLightDebounce">1000</integer>
-    <integer name="config_autoBrightnessDarkeningLightDebounce">1000</integer>
-
-    <!-- Array of output values for LCD backlight corresponding to the LUX values
-         in the config_autoBrightnessLevels array.  This array should have size one greater
-         than the size of the config_autoBrightnessLevels array.
-         The brightness values must be between 0 and 255 and be non-decreasing.
-         This must be overridden in platform specific overlays -->
-    <integer-array name="config_autoBrightnessLcdBacklightValues">
-        <item>10</item>   <!-- 0-15 -->
-        <item>20</item>   <!-- 15-40 -->
-        <item>40</item>   <!-- 40-190 -->
-        <item>55</item>   <!-- 190-350 -->
-        <item>88</item>   <!-- 350-600 -->
-        <item>130</item>  <!-- 600-1000 -->
-        <item>167</item>  <!-- 1000-1600 -->
-        <item>204</item>  <!-- 1600-3000 -->
-        <item>240</item>  <!-- 3000-10000 -->
-        <item>255</item>  <!-- 10000+ -->
-    </integer-array>
 
     <!-- Array of light sensor LUX values to define our levels for auto backlight brightness support.
          The N entries of this array define N + 1 control points as follows:
@@ -302,15 +274,158 @@
 
          Must be overridden in platform specific overlays -->
     <integer-array name="config_autoBrightnessLevels">
-        <item>15</item>
-        <item>40</item>
-        <item>190</item>
-        <item>350</item>
-        <item>600</item>
-        <item>1000</item>
+        <item>5</item>
+        <item>10</item>
+        <item>50</item>
+        <item>100</item>
+        <item>420</item>
         <item>1600</item>
         <item>3000</item>
-        <item>10000</item>
+    </integer-array>
+
+    <!-- Array of desired screen brightness in nits corresponding to the lux values
+         in the config_autoBrightnessLevels array. As with config_screenBrightnessMinimumNits and
+         config_screenBrightnessMaximumNits, the display brightness is defined as the measured
+         brightness of an all-white image.
+
+         If this is defined then:
+            - config_autoBrightnessLcdBacklightValues should not be defined
+            - config_screenBrightnessNits must be defined
+            - config_screenBrightnessBacklight must be defined
+
+         This array should have size one greater than the size of the config_autoBrightnessLevels
+         array. The brightness values must be non-negative and non-decreasing. This must be
+         overridden in platform specific overlays -->
+    <array name="config_autoBrightnessDisplayValuesNits">
+        <item>5.1</item>
+        <item>22.3</item>
+        <item>46.1</item>
+        <item>97.4</item>
+        <item>103.7</item>
+        <item>165.1</item>
+        <item>293</item>
+        <item>381.5</item>
+     </array>
+
+     <!-- An array of floats describing the screen brightness in nits corresponding to the backlight
+         values in the config_screenBrightnessBacklight array.  On OLED displays these  values
+         should be measured with an all white image while the display is in the fully on state.
+         Note that this value should *not* reflect the maximum brightness value for any high
+         brightness modes but only the maximum brightness value obtainable in a sustainable manner.
+
+         This array should be equal in size to config_screenBrightnessBacklight -->
+    <array name="config_screenBrightnessNits">
+        <item>1.9</item>
+        <item>2.5</item>
+        <item>3.2</item>
+        <item>5.1</item>
+        <item>7.2</item>
+        <item>8.5</item>
+        <item>9.8</item>
+        <item>12.8</item>
+        <item>16.3</item>
+        <item>18.2</item>
+        <item>22.3</item>
+        <item>26.9</item>
+        <item>32.4</item>
+        <item>40.8</item>
+        <item>46.7</item>
+        <item>51.1</item>
+        <item>56.2</item>
+        <item>60.5</item>
+        <item>63.7</item>
+        <item>68</item>
+        <item>73</item>
+        <item>77.5</item>
+        <item>83.5</item>
+        <item>88.4</item>
+        <item>92.8</item>
+        <item>97.4</item>
+        <item>103.7</item>
+        <item>108.1</item>
+        <item>113.2</item>
+        <item>119.1</item>
+        <item>125.4</item>
+        <item>129.7</item>
+        <item>136</item>
+        <item>142.3</item>
+        <item>146.8</item>
+        <item>153.4</item>
+        <item>158.7</item>
+        <item>165.1</item>
+        <item>169.5</item>
+        <item>177.7</item>
+        <item>189.9</item>
+        <item>201.7</item>
+        <item>215.4</item>
+        <item>228.6</item>
+        <item>243.9</item>
+        <item>258.6</item>
+        <item>276.6</item>
+        <item>293</item>
+        <item>312.9</item>
+        <item>333.7</item>
+        <item>355.1</item>
+        <item>381.5</item>
+    </array>
+
+     <!-- An array describing the screen's backlight values corresponding to the brightness
+         values in the config_screenBrightnessNits array.
+
+         This array should be equal in size to config_screenBrightnessBacklight. -->
+    <integer-array name="config_screenBrightnessBacklight">
+        <item>0</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>25</item>
+        <item>30</item>
+        <item>35</item>
+        <item>40</item>
+        <item>45</item>
+        <item>50</item>
+        <item>55</item>
+        <item>60</item>
+        <item>65</item>
+        <item>70</item>
+        <item>75</item>
+        <item>80</item>
+        <item>85</item>
+        <item>90</item>
+        <item>95</item>
+        <item>100</item>
+        <item>105</item>
+        <item>110</item>
+        <item>115</item>
+        <item>120</item>
+        <item>125</item>
+        <item>130</item>
+        <item>135</item>
+        <item>140</item>
+        <item>145</item>
+        <item>150</item>
+        <item>155</item>
+        <item>160</item>
+        <item>165</item>
+        <item>170</item>
+        <item>175</item>
+        <item>180</item>
+        <item>185</item>
+        <item>190</item>
+        <item>195</item>
+        <item>200</item>
+        <item>205</item>
+        <item>210</item>
+        <item>215</item>
+        <item>220</item>
+        <item>225</item>
+        <item>230</item>
+        <item>235</item>
+        <item>240</item>
+        <item>245</item>
+        <item>250</item>
+        <item>255</item>
     </integer-array>
 
     <!-- Set to true to add links to Cell Broadcast app from Settings and MMS app. -->

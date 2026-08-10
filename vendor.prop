@@ -107,6 +107,12 @@ drm.service.enabled=true
 # Factory Reset Protection
 ro.frp.pst=/dev/block/bootdevice/by-name/frp
 
+# Fingerprint
+ro.vendor.feature.fingerprint_sensorui_position_center_r=94
+ro.vendor.feature.fingerprint_sensorui_position_center_x=540
+ro.vendor.feature.fingerprint_sensorui_position_center_y=2162
+ro.vendor.feature.zte_underscreen_fingerprint_enable=true
+
 # Keystore
 ro.hardware.keystore_desede=true
 

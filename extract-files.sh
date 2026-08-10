@@ -59,6 +59,9 @@ function blob_fixup() {
             hexdump -ve '1/1 "%.2X"' "${2}" | sed "s/21008052130A0094/210080521F2003D5/g" | xxd -r -p > "${TMPDIR}/${1##*/}"
             mv "${TMPDIR}/${1##*/}" "${2}"
             ;;
+        vendor/lib64/hw/fingerprint.lito.so)
+            sed -i 's/\x00libfingerprint.default.so\x00/\x00fingerprint.lito.so\x00\x00\x00\x00\x00\x00\x00/' "${2}"
+            ;;
     esac
 }
 

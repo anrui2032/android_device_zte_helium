@@ -587,7 +587,7 @@ vendor/bin/feature_enabler_client
 vendor/etc/init/feature_enabler_client.rc
 
 # Fingerprint
-vendor/lib64/hw/fingerprint.gf95xx.default.so
+vendor/lib64/hw/fingerprint.gf95xx.default.so:vendor/lib64/hw/fingerprint.lito.so|78a27f25d26908f2c724f40d73ebcb53b8e04ec3
 vendor/lib64/libgf_hal.so
 vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint@2.1.so
 

@@ -299,13 +299,19 @@ PRODUCT_PACKAGES += \
     libstagefrighthw
 
 # Overlays
-DEVICE_PACKAGE_OVERLAYS += \
-    $(LOCAL_PATH)/overlay \
-    $(LOCAL_PATH)/overlay-lineage
+PRODUCT_PACKAGES += \
+    CarrierConfigOverlayHelium \
+    DialerOverlayHelium \
+    FrameworkOverlayHelium \
+    LineageSDKOverlayHelium \
+    SettingsOverlayHelium \
+    SettingsProviderOverlayHelium \
+    SystemUIOverlayHelium \
+    TelephonyOverlayHelium \
+    WifiOverlayHelium \
+    WifiResCommon
 
 PRODUCT_ENFORCE_RRO_TARGETS := *
-PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += \
-    $(LOCAL_PATH)/overlay/packages/apps/CarrierConfig
 
 # Partitions
 PRODUCT_BUILD_SUPER_PARTITION := false
@@ -452,10 +458,8 @@ PRODUCT_PACKAGES += \
     libwifi-hal-ctrl \
     libwifi-hal-qcom \
     libwpa_client \
-    TargetWifiOverlay \
     vendor.qti.hardware.wifi.hostapd@1.2.vendor \
     vendor.qti.hardware.wifi.supplicant@2.2.vendor \
-    WifiResCommon \
     wpa_supplicant \
     wpa_supplicant.conf
 

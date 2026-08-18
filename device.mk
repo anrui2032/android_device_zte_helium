@@ -134,6 +134,17 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.3-service.helium
 
+PRODUCT_PACKAGES += \
+    firmware_goodixfp.b00_symlink \
+    firmware_goodixfp.b01_symlink \
+    firmware_goodixfp.b02_symlink \
+    firmware_goodixfp.b03_symlink \
+    firmware_goodixfp.b04_symlink \
+    firmware_goodixfp.b05_symlink \
+    firmware_goodixfp.b06_symlink \
+    firmware_goodixfp.b07_symlink \
+    firmware_goodixfp.mdt_symlink
+
 # Fastbootd
 PRODUCT_PACKAGES += \
     fastbootd

@@ -21,3 +21,66 @@ install_symlink {
     installed_location: "firmware/wlan/qca_cld/WCNSS_qcom_cfg.ini",
     symlink_target: "/vendor/etc/wifi/wlan/WCNSS_qcom_cfg.ini",
 }
+
+install_symlink {
+    name: "firmware_goodixfp.b00_symlink",
+    vendor: true,
+    installed_location: "firmware/goodixfp.b00",
+    symlink_target: "/vendor/firmware_mnt/image/goodixfp.b00",
+}
+
+install_symlink {
+    name: "firmware_goodixfp.b01_symlink",
+    vendor: true,
+    installed_location: "firmware/goodixfp.b01",
+    symlink_target: "/vendor/firmware_mnt/image/goodixfp.b01",
+}
+
+install_symlink {
+    name: "firmware_goodixfp.b02_symlink",
+    vendor: true,
+    installed_location: "firmware/goodixfp.b02",
+    symlink_target: "/vendor/firmware_mnt/image/goodixfp.b02",
+}
+
+install_symlink {
+    name: "firmware_goodixfp.b03_symlink",
+    vendor: true,
+    installed_location: "firmware/goodixfp.b03",
+    symlink_target: "/vendor/firmware_mnt/image/goodixfp.b03",
+}
+
+install_symlink {
+    name: "firmware_goodixfp.b04_symlink",
+    vendor: true,
+    installed_location: "firmware/goodixfp.b04",
+    symlink_target: "/vendor/firmware_mnt/image/goodixfp.b04",
+}
+
+install_symlink {
+    name: "firmware_goodixfp.b05_symlink",
+    vendor: true,
+    installed_location: "firmware/goodixfp.b05",
+    symlink_target: "/vendor/firmware_mnt/image/goodixfp.b05",
+}
+
+install_symlink {
+    name: "firmware_goodixfp.b06_symlink",
+    vendor: true,
+    installed_location: "firmware/goodixfp.b06",
+    symlink_target: "/vendor/firmware_mnt/image/goodixfp.b06",
+}
+
+install_symlink {
+    name: "firmware_goodixfp.b07_symlink",
+    vendor: true,
+    installed_location: "firmware/goodixfp.b07",
+    symlink_target: "/vendor/firmware_mnt/image/goodixfp.b07",
+}
+
+install_symlink {
+    name: "firmware_goodixfp.mdt_symlink",
+    vendor: true,
+    installed_location: "firmware/goodixfp.mdt",
+    symlink_target: "/vendor/firmware_mnt/image/goodixfp.mdt",
+}

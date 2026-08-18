@@ -422,7 +422,7 @@ vendor/lib64/libwa_refocus.so
 vendor/lib64/libwa_rtdof.so
 vendor/lib64/libwa_widelens_undistort.so
 vendor/lib64/libzte_enhance.so
-vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|a32c1bf60af19f977a9743a326de16a340148869
+vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 
 # Charger
 vendor/bin/hvdcp_opti
@@ -585,7 +585,7 @@ vendor/bin/feature_enabler_client
 vendor/etc/init/feature_enabler_client.rc
 
 # Fingerprint
-vendor/lib64/hw/fingerprint.gf95xx.default.so:vendor/lib64/hw/fingerprint.lito.so|861197bdb153f5f53a28fe0d7ff06c3b4c6a5bf4
+vendor/lib64/hw/fingerprint.gf95xx.default.so:vendor/lib64/hw/fingerprint.lito.so
 vendor/lib64/libgf_hal.so
 vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint@2.1.so
 
@@ -740,7 +740,7 @@ vendor/lib64/libteec.so
 vendor/lib64/vendor.zte.fingerprint.ifaahidl@1.0.so
 
 # IMS
-system_ext/lib64/lib-imsvideocodec.so|041df54f896402392b4ace293c5b8aa455a7075c
+system_ext/lib64/lib-imsvideocodec.so
 system_ext/lib64/lib-imsvt.so
 system_ext/lib64/lib-imsvtextutils.so
 system_ext/lib64/lib-imsvtutils.so
